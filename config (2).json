@@ -1,0 +1,173 @@
+{
+  "nombre": "Omnixia",
+  "eslogan": "“Todo lo que necesitas para avanzar, en un solo lugar”",
+  "descripcionHero": "Accede al conocimiento que redefine tu futuro profesional, con certificación y respaldo garantizado...",
+  "email": "tu@email.com",
+  "whatsapp": "3122085001",
+  "textoBotonVerCursos": "Productos Digitales Disponibles ✅📊📌📋",
+  "textoBotonWhatsApp": "Chatear en WhatsApp",
+  "textoLabelEstudiantes": "Más de 5.000 personas ya eligieron avanzar. ¿Y tú?",
+  "textoLabelValoracion": "4.9/5 valoración media",
+  "textoLabelSoporte": "Soporte especializado",
+  "textoLabelActualizaciones": "Actualizaciones incluidas",
+  "textoTituloProductos": "Lo Más TOP del Mercado Digital",
+  "textoSubtituloProductos": "Accede a nuestra selección premium de productos digitales y obtén resultados desde el primer día…",
+  "textoTituloBeneficios": "¿Por qué elegirnos?",
+  "textoBotonComprar": "Comprar ahora",
+  "textoBotonMasInfo": "Más información",
+  "textoBotonVolver": "Volver a cursos",
+  "textoBadgeBestseller": "⭐ Bestseller",
+  "textoLabelPrecio": "Precio especial:",
+  "textoLabelPrecioOriginal": "Antes:",
+  "chatbotSaludo": "¡Hola! 👋 Bienvenido/a a Omnixia🤖⚙️📨",
+  "chatbotMensajeInicial": "Soy tu asistente y estoy aquí para ayudarte a encontrar el curso perfecto para ti.",
+  "chatbotOpcionVerCursos": "Productos Digitales Disponibles 📊📌📋✅",
+  "chatbotOpcionPregunta": "Tengo una pregunta ❓",
+  "chatbotOpcionAsesor": "Necesito Un Asesor 👨🏻‍💻📞",
+  "chatbotImagen": "https://toolkit.artlist.io/image-video-generator/f81f030c-853e-44bc-84e4-6dec4814e457?mode=image&modelGroupID=117&utm_source=google&utm_medium=cpc&utm_campaign=22359389894&utm_content=179407079501&utm_term=generador+de+im%C3%A1genes+con+ia&keyword=generador+de+im%C3%A1genes+con+ia&ad=764008492961&matchtype=e&device=c&gad_source=1&gad_campaignid=22359389894&gbraid=0AAAAACuwFJ2xn4Zd-hQybgnmTToEpazKv&gclid=CjwKCAiAkbbMBhB2EiwANbxtbU_EWss1qN_GIlErdNQABcyel3NvTvLsf0tGAqr3zaHBsSxQf848TRoC7D4QAvD_BwE&assetId=f25648ac-9f96-4cb0-89eb-2151ab1c6cda&mediaType=image-video&assetWidth=2048&assetHeight=2048&assetAspectRatio=1%3A1",
+  "colorPrimario": "#10b981",
+  "colorSecundario": "#3b82f6",
+  "colorTextoPrincipal": "#ffffff",
+  "colorTextoSecundario": "#d1d5db",
+  "colorTextoAcento": "#10b981",
+  "fuentePrincipal": "Playfair Display",
+  "fuenteTitulos": "Playfair Display",
+  "negrillaTitulos": true,
+  "negrillaTexto": true,
+  "estiloItalic": true,
+  "fondoColor": "#171717",
+  "fondoImagen": "",
+  "fondoOpacidad": 50,
+  "beneficios": {
+    "acceso": {
+      "titulo": "¡Acceso Inmediato! 🔐✅",
+      "descripcion": "Compra confirmada, acceso desbloqueado al instante. Empieza hoy mismo y no pierdas ni un minuto más.",
+      "icono": "🚀",
+      "imagenIcono": "https://app.leonardo.ai/generation/image/minimalist-premium-icon-open-padlock-subtle-6a9aee4d-d6de-486a-a910-4d08d61ece57"
+    },
+    "certificado": {
+      "titulo": "Certificado de Finalización 🎓📄",
+      "descripcion": "Al finalizar el programa, obtendrás tu Certificación Profesional que valida oficialmente tus nuevas habilidades.",
+      "icono": "🎓",
+      "imagenIcono": "https://app.leonardo.ai/generation/image/minimalist-premium-icon-certificate-diploma-small-3ca9adf8-3e1a-4671-a425-c4cc333aa9f1"
+    },
+    "garantia": {
+      "titulo": "7 Días de Garantía 🔏7️⃣",
+      "descripcion": "Riesgo cero para ti. Si el programa no cumple tus expectativas, recibes el 100% de tu inversión de vuelta en menos de 48 horas.",
+      "icono": "🛡️",
+      "imagenIcono": "https://app.leonardo.ai/generation/image/minimalist-premium-icon-shield-check-mark-inside-e068298e-0a01-427c-8cce-8a0809a7164e"
+    }
+  },
+  "credibilidad": {
+    "estudiantes": "Más de 5,000 estudiantes",
+    "valoracion": "4.9/5 valoración media",
+    "soporte": "Soporte especializado",
+    "actualizaciones": "Actualizaciones incluidas"
+  },
+  "productos": [
+    {
+      "id": "curso-1",
+      "nombre": "Pastelería Canina y Felina",
+      "descripcion": "¡Convierte tu amor por las mascotas en un negocio dulce y rentable!\n",
+      "precio": "69,99 US$",
+      "precioOriginal": "140 US$",
+      "linkHotmart": "https://go.hotmart.com/Y104014846V?dp=1",
+      "imagen": "https://static-media.hotmart.com/asUNuYr1iYzNfWOFWW_KKTPFbYY=/300x300/smart/filters:format(webp):background_color(white)/hotmart/product_pictures/fecd9577-413a-44e0-8bd3-52dd17ffc502/Mastersello20210309T095526453.jpg?w=920",
+      "palabrasClave": [
+        "marketing",
+        "digital",
+        "online",
+        "ventas"
+      ],
+      "caracteristicas": [
+        "Acceso al Método Profesional de Pastelería Pet  Acceso a comunidad privada exclusiva",
+        "Recetario Profesional Gourmet Pet Aprobado Técnicas Avanzadas de Decoración Profesional  Módulo de Productos Especiales y Diferenciación  Información Privilegiada Sobre Su Nutrición",
+        "Bonus Exclusivos de Alto Impacto"
+      ]
+    },
+    {
+      "id": "curso-2",
+      "nombre": "Guía de Inversiones",
+      "descripcion": "Domina el arte de invertir. Desde principiantes hasta avanzados.",
+      "precio": "",
+      "precioOriginal": "",
+      "linkHotmart": "",
+      "imagen": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=400&fit=crop",
+      "palabrasClave": [
+        "invertir",
+        "inversiones",
+        "finanzas",
+        "dinero"
+      ],
+      "caracteristicas": [
+        "Estrategias probadas",
+        "Análisis de mercado",
+        "Gestión de riesgos",
+        "Cartera modelo"
+      ]
+    },
+    {
+      "id": "curso-3",
+      "nombre": "Desarrollo Web Master",
+      "descripcion": "Convierte en un desarrollador web completo en tiempo récord.",
+      "precio": "",
+      "precioOriginal": "",
+      "linkHotmart": "",
+      "imagen": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=400&fit=crop",
+      "palabrasClave": [
+        "programar",
+        "código",
+        "desarrollo",
+        "apps"
+      ],
+      "caracteristicas": [
+        "10 proyectos completos",
+        "Portafolio profesional",
+        "Prep para entrevistas",
+        "Soporte técnico"
+      ]
+    },
+    {
+      "id": "curso-4",
+      "nombre": "Fotografía Profesional",
+      "descripcion": "Domina la fotografía desde básica hasta avanzada. Técnicas de iluminación, composición y edición.",
+      "precio": "R$ 147",
+      "precioOriginal": "R$ 297",
+      "linkHotmart": "https://hotmart.com/product/curso4",
+      "imagen": "https://images.unsplash.com/photo-1542038784456-1ea8e835640e?w=800&h=400&fit=crop",
+      "palabrasClave": [
+        "fotografía",
+        "fotos",
+        "cámara",
+        "editar"
+      ],
+      "caracteristicas": [
+        "20+ lecciones en video",
+        "Edición con Lightroom",
+        "Sesiones prácticas",
+        "Feedback personalizado"
+      ]
+    },
+    {
+      "id": "curso-5",
+      "nombre": "YouTube Crecimiento",
+      "descripcion": "Cómo hacer crecer tu canal de YouTube desde cero. SEO, thumbnails, edición y monetización.",
+      "precio": "R$ 197",
+      "precioOriginal": "R$ 397",
+      "linkHotmart": "https://hotmart.com/product/curso5",
+      "imagen": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=400&fit=crop",
+      "palabrasClave": [
+        "youtube",
+        "vídeos",
+        "crear",
+        "monetizar"
+      ],
+      "caracteristicas": [
+        "Estrategia de contenidos",
+        "Técnicas de SEO",
+        "Diseño de thumbnails",
+        "Programación de videos"
+      ]
+    }
+  ]
+}
